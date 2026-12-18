@@ -1,0 +1,6 @@
+{
+  "name": "Volt Athletics",
+  "description": "Strength training, personal training, HIIT, yoga & pilates, and nationwide online coaching based in Austin, TX.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
